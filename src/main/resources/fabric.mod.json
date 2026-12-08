@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "queenvisuals",
+  "version": "1.0.0",
+  "name": "Queen Visuals",
+  "description": "Visual modules. Open menu with Right Shift.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.queen.visuals.QueenVisuals"] },
+  "mixins": ["queenvisuals.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
